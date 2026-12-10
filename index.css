@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   MBJBS Business Systems — Scoped Demo Theme (html.demo-mbjbs ONLY)
+   Zero impact on production (/).
+   Palette:
+     - Deep Corporate Navy : #00274D (hover #01386B)
+     - Royal Corporate Blue: #0066B3 (hover #004E8C)
+     - Electric Cyan Accent: #05B6D7
+     - Ice Mist Canvas     : #F4F7FB
+     - Soft Sky Tint       : #EBF5FC / #D6ECF9
+     - Cool Blue Border    : #DCE6F2 / #B4DAF5
+   ========================================================================== */
+html.demo-mbjbs {
+  --mbjbs-navy: #00274D;
+  --mbjbs-navy-hover: #01386B;
+  --mbjbs-blue: #0066B3;
+  --mbjbs-blue-hover: #004E8C;
+  --mbjbs-cyan: #05B6D7;
+  --mbjbs-ice: #F4F7FB;
+  --mbjbs-tint: #EBF5FC;
+  --mbjbs-tint-strong: #D6ECF9;
+  --mbjbs-border: #DCE6F2;
+  --mbjbs-border-accent: #B4DAF5;
+}
+
+html.demo-mbjbs body,
+html.demo-mbjbs .font-sans {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Surfaces & Cool Corporate Neutrals */
+html.demo-mbjbs .bg-slate-50 {
+  background-color: #F4F7FB !important;
+}
+html.demo-mbjbs .bg-slate-900 {
+  background-color: #00274D !important;
+}
+html.demo-mbjbs .hover\:bg-slate-800:hover {
+  background-color: #01386B !important;
+}
+html.demo-mbjbs .text-slate-900 {
+  color: #00274D !important;
+}
+html.demo-mbjbs .border-slate-100 {
+  border-color: #E6EFF8 !important;
+}
+html.demo-mbjbs .border-slate-200 {
+  border-color: #D4E2F0 !important;
+}
+html.demo-mbjbs .border-slate-200\/80 {
+  border-color: rgba(212, 226, 240, 0.85) !important;
+}
+
+/* Primary Solid Accent (#FF6B35 / orange-500 -> MBJBS Royal Blue #0066B3) */
+html.demo-mbjbs .bg-\[\#FF6B35\],
+html.demo-mbjbs .bg-orange-500 {
+  background-color: #0066B3 !important;
+}
+html.demo-mbjbs .hover\:bg-\[\#e65a25\]:hover,
+html.demo-mbjbs .hover\:bg-\[\#e85a20\]:hover {
+  background-color: #004E8C !important;
+}
+
+/* Soft Accent Tints (bg-orange-50 / bg-orange-100 -> MBJBS Ice-Sky Tints) */
+html.demo-mbjbs .bg-orange-50 {
+  background-color: #EBF5FC !important;
+}
+html.demo-mbjbs .bg-orange-50\/20 {
+  background-color: rgba(235, 245, 252, 0.45) !important;
+}
+html.demo-mbjbs .bg-orange-50\/30 {
+  background-color: rgba(235, 245, 252, 0.55) !important;
+}
+html.demo-mbjbs .bg-orange-50\/40 {
+  background-color: rgba(235, 245, 252, 0.65) !important;
+}
+html.demo-mbjbs .bg-orange-50\/50 {
+  background-color: rgba(235, 245, 252, 0.72) !important;
+}
+html.demo-mbjbs .bg-orange-50\/60 {
+  background-color: rgba(235, 245, 252, 0.8) !important;
+}
+html.demo-mbjbs .bg-orange-50\/70 {
+  background-color: rgba(235, 245, 252, 0.88) !important;
+}
+html.demo-mbjbs .bg-orange-50\/80 {
+  background-color: rgba(235, 245, 252, 0.94) !important;
+}
+html.demo-mbjbs .bg-orange-100 {
+  background-color: #D6ECF9 !important;
+}
+html.demo-mbjbs .hover\:bg-orange-50:hover,
+html.demo-mbjbs .active\:bg-orange-50:active,
+html.demo-mbjbs .group:hover .group-hover\:bg-orange-50 {
+  background-color: #EBF5FC !important;
+}
+html.demo-mbjbs .hover\:bg-orange-50\/70:hover {
+  background-color: rgba(235, 245, 252, 0.85) !important;
+}
+html.demo-mbjbs .hover\:bg-orange-100:hover {
+  background-color: #C7E4F7 !important;
+}
+
+/* Text Accents (#FF6B35 / orange-* -> MBJBS Royal Blue / Navy) */
+html.demo-mbjbs .text-\[\#FF6B35\],
+html.demo-mbjbs .text-orange-500,
+html.demo-mbjbs .text-orange-600 {
+  color: #0066B3 !important;
+}
+html.demo-mbjbs .text-orange-400 {
+  color: #0284C7 !important;
+}
+html.demo-mbjbs .text-orange-700 {
+  color: #004E8C !important;
+}
+html.demo-mbjbs .text-orange-800,
+html.demo-mbjbs .text-orange-900 {
+  color: #00274D !important;
+}
+html.demo-mbjbs .text-orange-100 {
+  color: #BAE6FD !important;
+}
+html.demo-mbjbs .hover\:text-\[\#FF6B35\]:hover,
+html.demo-mbjbs .hover\:text-orange-500:hover,
+html.demo-mbjbs .hover\:text-orange-600:hover,
+html.demo-mbjbs .group:hover .group-hover\:text-\[\#FF6B35\] {
+  color: #0066B3 !important;
+}
+html.demo-mbjbs .hover\:text-orange-700:hover {
+  color: #004E8C !important;
+}
+
+/* Borders & Rings */
+html.demo-mbjbs .border-\[\#FF6B35\],
+html.demo-mbjbs .border-orange-500 {
+  border-color: #0066B3 !important;
+}
+html.demo-mbjbs .border-\[\#FF6B35\]\/50 {
+  border-color: rgba(0, 102, 179, 0.5) !important;
+}
+html.demo-mbjbs .border-orange-100 {
+  border-color: #D6ECF9 !important;
+}
+html.demo-mbjbs .border-orange-200 {
+  border-color: #B4DAF5 !important;
+}
+html.demo-mbjbs .border-orange-200\/60 {
+  border-color: rgba(180, 218, 245, 0.7) !important;
+}
+html.demo-mbjbs .border-orange-300 {
+  border-color: #7CC4F0 !important;
+}
+html.demo-mbjbs .hover\:border-\[\#FF6B35\]:hover {
+  border-color: #0066B3 !important;
+}
+html.demo-mbjbs .hover\:border-\[\#FF6B35\]\/30:hover {
+  border-color: rgba(0, 102, 179, 0.35) !important;
+}
+html.demo-mbjbs .hover\:border-orange-100:hover {
+  border-color: #D6ECF9 !important;
+}
+html.demo-mbjbs .hover\:border-orange-200:hover {
+  border-color: #93CCF2 !important;
+}
+html.demo-mbjbs .focus\:border-\[\#FF6B35\]:focus {
+  border-color: #0066B3 !important;
+}
+html.demo-mbjbs .focus\:ring-\[\#FF6B35\]:focus,
+html.demo-mbjbs .ring-\[\#FF6B35\] {
+  --tw-ring-color: #0066B3 !important;
+}
+html.demo-mbjbs .focus\:ring-\[\#FF6B35\]\/10:focus,
+html.demo-mbjbs .ring-orange-500\/10 {
+  --tw-ring-color: rgba(0, 102, 179, 0.14) !important;
+}
+html.demo-mbjbs .focus\:ring-\[\#FF6B35\]\/20:focus,
+html.demo-mbjbs .focus\:ring-orange-500\/20:focus {
+  --tw-ring-color: rgba(0, 102, 179, 0.22) !important;
+}
+html.demo-mbjbs .ring-orange-50\/50 {
+  --tw-ring-color: rgba(235, 245, 252, 0.7) !important;
+}
+
+/* Accent Color, SVG Fill & Shadows */
+html.demo-mbjbs .accent-\[\#FF6B35\] {
+  accent-color: #0066B3 !important;
+}
+html.demo-mbjbs .fill-\[\#FF6B35\] {
+  fill: #0066B3 !important;
+}
+html.demo-mbjbs .shadow-orange-200 {
+  --tw-shadow-color: rgba(0, 102, 179, 0.22) !important;
+  --tw-shadow: var(--tw-shadow-colored) !important;
+}
+html.demo-mbjbs .shadow-orange-500\/10 {
+  --tw-shadow-color: rgba(0, 102, 179, 0.12) !important;
+  --tw-shadow: var(--tw-shadow-colored) !important;
+}
+html.demo-mbjbs .shadow-orange-500\/20 {
+  --tw-shadow-color: rgba(0, 102, 179, 0.22) !important;
+  --tw-shadow: var(--tw-shadow-colored) !important;
+}
+html.demo-mbjbs .shadow-orange-500\/30 {
+  --tw-shadow-color: rgba(0, 102, 179, 0.28) !important;
+  --tw-shadow: var(--tw-shadow-colored) !important;
+}
+html.demo-mbjbs .focus\:shadow-orange-500\/5:focus {
+  --tw-shadow-color: rgba(0, 102, 179, 0.08) !important;
+  --tw-shadow: var(--tw-shadow-colored) !important;
+}
+

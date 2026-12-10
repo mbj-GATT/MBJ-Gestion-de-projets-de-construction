@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr" class="demo-mbjbs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>MBJBS Business Systems — Démo Interactive</title>
+    <meta name="description" content="Version de démonstration interactive MBJBS Business Systems avec données fictives isolées.">
+    <meta name="theme-color" content="#00274D">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <!-- iOS support -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="MBJBS Démo">
+    <link rel="apple-touch-icon" href="/demo-icon.png">
+    <link rel="icon" type="image/png" href="/demo-icon.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+    <script>
+      window.__APP_DEMO_MODE__ = true;
+    </script>
+
+    <style>
+        body {
+          font-family: 'Plus Jakarta Sans', sans-serif;
+          -webkit-tap-highlight-color: transparent;
+          background-color: #F4F7FB;
+          color: #00274D;
+          margin: 0;
+          padding: 0;
+        }
+        .font-logo { font-family: 'Oswald', sans-serif; }
+
+        html, body {
+          height: 100%;
+          overflow: hidden;
+          position: fixed;
+          width: 100%;
+        }
+        #root {
+          height: 100vh;
+          overflow-y: auto;
+          -webkit-overflow-scrolling: touch;
+        }
+        @media print {
+          html, body {
+            height: auto !important;
+            overflow: visible !important;
+            position: static !important;
+            width: auto !important;
+            background-color: #ffffff !important;
+          }
+          #root {
+            height: auto !important;
+            overflow: visible !important;
+          }
+        }
+    </style>
+</head>
+<body class="text-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

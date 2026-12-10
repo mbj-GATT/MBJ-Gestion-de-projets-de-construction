@@ -1,0 +1,7 @@
+{
+  "name": "Gestion Projets de Construction",
+  "description": "Une application complète pour la gestion de projets de construction : production, soumissions, contrats, facturation et suivi média avant/après.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
